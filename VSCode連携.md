@@ -1,6 +1,8 @@
 # 目次
 * [[Gitとの連携方法|VSCode連携#Gitとの連携方法]]
 * [[Commit, Push, Pullのやり方|VSCode連携#Commit-Push-Pullのやり方]]
+* [[その他の便利機能|VSCode連携#その他の便利機能]]
+<br/>
 
 # Gitとの連携方法
 
