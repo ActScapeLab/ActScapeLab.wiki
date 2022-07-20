@@ -5,7 +5,8 @@
 
 # Gitとの連携方法
 
-1. [[リポジトリを作成|基本操作#リポジトリの作成方法]]したり、[[Clone|基本操作#リポジトリのデータを自身のPCに保存する]]したりしておくことでローカルにリポジトリのフォルダを作成する
+1. <a href="https://github.com/cvlSitt/HowToGIT/wiki/%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C#%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA%E3%81%AE%E4%BD%9C%E6%88%90%E6%96%B9%E6%B3%95" target="_blank">リポジトリを作成</a>
+1. [リポジトリを作成](https://github.com/cvlSitt/HowToGIT/wiki/%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C#%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA%E3%81%AE%E4%BD%9C%E6%88%90%E6%96%B9%E6%B3%95){:target="_blank" rel="noopener"}したり、[Clone](https://github.com/cvlSitt/HowToGIT/wiki/%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C#%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E8%87%AA%E8%BA%AB%E3%81%AEpc%E3%81%AB%E4%BF%9D%E5%AD%98%E3%81%99%E3%82%8B){:target="_blank" rel="noopener"}したりしておくことでローカルにリポジトリのフォルダを作成する
 1. VSCodeを開き、リポジトリのフォルダをVSCodeへドラッグアンドドロップする
 1. 「フォルダの作成者を信頼しますか？」というダイアログでは「信頼する」ボタンを押す
 
