@@ -22,7 +22,7 @@
 ここで適当なファイルを選択すると以下の画面のように変更点をハイライトした画面を見ることができる。
 ![image](https://user-images.githubusercontent.com/101854188/179884354-8ec7e54e-0d05-4936-96c8-a75b397f19bd.png)
 
-また、デフォルトでは変更のあったファイルをただ列挙しているが、階層表示に切り替える場合は上のほうにある![image](https://user-images.githubusercontent.com/101854188/179883766-45ad5344-da46-4ef9-9fcb-1a818a2122c1.png)を押すことで変更できる
+また、デフォルトでは変更のあったファイルをただ列挙しているが、階層表示に切り替える場合は上のほうにある![image](https://user-images.githubusercontent.com/101854188/179883766-45ad5344-da46-4ef9-9fcb-1a818a2122c1.png)を押すことで変更できる<br/>
 ![image](https://user-images.githubusercontent.com/101854188/179884684-68e5f0ba-235e-4e0e-a3a5-705544bd48d1.png)
 ![image](https://user-images.githubusercontent.com/101854188/179884568-76a2fe0d-4a64-4b3f-9345-1a471df1d5c5.png)
 
@@ -46,18 +46,40 @@
     ![image](https://user-images.githubusercontent.com/101854188/179889531-de5ad3a7-3110-416b-b670-94b036ad77cf.png)
 
 
-
 ## Push
+全ての変更をコミットするとVSCode上のGitの画面に「変更を同期する」というボタンが表示される
+
+これを押すことで変更がPushされ、GitHubから変更済みの最新データを閲覧することができる
+
+![image](https://user-images.githubusercontent.com/101854188/179943899-4e7a3908-c87c-4e61-ac83-4cb91d8809aa.png)
 
 
 ## Pull
+Commitボタンの左側にあるメニューボタンを押すと、Pushという項目があるため、これを選択することでリモートリポジトリからデータをロードすることができる
+
+![image](https://user-images.githubusercontent.com/101854188/179945100-eceed8ff-3c40-4bce-89d4-e700bc937a69.png)
+
 
 
 # その他の便利機能
 ## ファイルの変更をすべて元に戻す
+変更を取り消したいファイルやフォルダについて、それらの横に表示されている![image](https://user-images.githubusercontent.com/101854188/179946632-d506188d-72fc-45db-9f70-ff4cd7910f64.png)を押す
+
+これにより、ファイルやフォルダの内容を最後にコミットされた際の状態までロールバックすることができる
 
 
 ## 直前のコミットを元に戻す
+Commitボタンの左側にあるメニューボタンを押し、図のように項目をたどっていくと「直前のコミットを取り消す」という項目がある
+
+これを選択すると、前のコミットが元に戻り、コミットメッセージを変更したり、コミットするファイルを変更することができる
+
+![image](https://user-images.githubusercontent.com/101854188/179947106-4e23a765-d24a-4913-90ed-a67afe658295.png)
 
 
 ## branchの切り替え
+VSCodeの左下にある![image](https://user-images.githubusercontent.com/101854188/179949222-3f053a2b-fe89-4c59-859e-a4f73c4f9e35.png)を選択し、上側に以下のような選択画面が出ることを確認する
+
+選択画面で切り替えたい（新規作成したい）ブランチを選択することでブランチの切り替えを行うことができる
+
+![image](https://user-images.githubusercontent.com/101854188/179949501-8f5f5fa8-04ef-4976-8fe6-01183f92ffeb.png)
+
