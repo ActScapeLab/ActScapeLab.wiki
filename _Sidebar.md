@@ -7,6 +7,7 @@
 # 応用編
 * [[VSCode連携]]
 * [[Issues]]
+* [[Pull Requests]]
 * [[さらに活用する]]
 
 # 困ったとき
