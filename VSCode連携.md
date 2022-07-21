@@ -31,7 +31,9 @@
 ### 変更履歴をすべてCommitしたい場合
 一般的にはこの方法でコミットを行っていけばよい
 1. このメッセージボックスに変更内容を端的に表した一文（○○の変更を行った、○○のデータを追加した、など）を記入する
+
     <img src=https://user-images.githubusercontent.com/101854188/179887568-a5e93315-fd1b-4e8a-b774-6e4ff99ac1dc.png width=40%/>
+
 1. メッセージと変更内容を記録するファイルに問題がなければ![image](https://user-images.githubusercontent.com/101854188/179887791-1503c4cf-1b7d-47d0-8ba9-76efecb96cfd.png)を押すことでコミットが行われる
 
 
