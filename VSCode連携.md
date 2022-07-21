@@ -30,8 +30,8 @@
 ## Commit
 ### 変更履歴をすべてCommitしたい場合
 一般的にはこの方法でコミットを行っていけばよい
-1. このメッセージボックスに変更内容を端的に表した一文（○○の変更を行った、○○のデータを追加した、など）を記入する<br/>
-    ![image](https://user-images.githubusercontent.com/101854188/179887568-a5e93315-fd1b-4e8a-b774-6e4ff99ac1dc.png)
+1. このメッセージボックスに変更内容を端的に表した一文（○○の変更を行った、○○のデータを追加した、など）を記入する
+    <img src=https://user-images.githubusercontent.com/101854188/179887568-a5e93315-fd1b-4e8a-b774-6e4ff99ac1dc.png width=40%/>
 1. メッセージと変更内容を記録するファイルに問題がなければ![image](https://user-images.githubusercontent.com/101854188/179887791-1503c4cf-1b7d-47d0-8ba9-76efecb96cfd.png)を押すことでコミットが行われる
 
 
@@ -42,8 +42,9 @@
 
 0. 表示を階層表示に変更しておいたほうがフォルダ内のファイルを一括で選択することができるため便利
 0. メッセージを付けたい変更内容について、ファイルやフォルダの横に表示されている![image](https://user-images.githubusercontent.com/101854188/179889389-c1e4ebcb-77bf-4fa8-89ee-974deef740aa.png)を押す
-0. 記録したい内容がすべてステージに移動したら、メッセージを記入したうえで![image](https://user-images.githubusercontent.com/101854188/179887791-1503c4cf-1b7d-47d0-8ba9-76efecb96cfd.png)を押してコミットする<br/>
-    ![image](https://user-images.githubusercontent.com/101854188/179889531-de5ad3a7-3110-416b-b670-94b036ad77cf.png)
+0. 記録したい内容がすべてステージに移動したら、メッセージを記入したうえで![image](https://user-images.githubusercontent.com/101854188/179887791-1503c4cf-1b7d-47d0-8ba9-76efecb96cfd.png)を押してコミットする
+
+    <img src=https://user-images.githubusercontent.com/101854188/179889531-de5ad3a7-3110-416b-b670-94b036ad77cf.png width=40%/>
 
 
 ## Push
@@ -51,13 +52,13 @@
 
 これを押すことで変更がPushされ、GitHubから変更済みの最新データを閲覧することができる
 
-![image](https://user-images.githubusercontent.com/101854188/179943899-4e7a3908-c87c-4e61-ac83-4cb91d8809aa.png)
+<img src=https://user-images.githubusercontent.com/101854188/179943899-4e7a3908-c87c-4e61-ac83-4cb91d8809aa.png width=40%/>
 
 
 ## Pull
 Commitボタンの左側にあるメニューボタンを押すと、Pushという項目があるため、これを選択することでリモートリポジトリからデータをロードすることができる
 
-![image](https://user-images.githubusercontent.com/101854188/179945100-eceed8ff-3c40-4bce-89d4-e700bc937a69.png)
+<img src=https://user-images.githubusercontent.com/101854188/179945100-eceed8ff-3c40-4bce-89d4-e700bc937a69.png width=40%/>
 
 
 
@@ -73,7 +74,7 @@ Commitボタンの左側にあるメニューボタンを押し、図のよう�
 
 これを選択すると、前のコミットが元に戻り、コミットメッセージを変更したり、コミットするファイルを変更することができる
 
-![image](https://user-images.githubusercontent.com/101854188/179947106-4e23a765-d24a-4913-90ed-a67afe658295.png)
+<img src=https://user-images.githubusercontent.com/101854188/179947106-4e23a765-d24a-4913-90ed-a67afe658295.png width=40%/>
 
 
 ## branchの切り替え
@@ -81,5 +82,5 @@ VSCodeの左下にある![image](https://user-images.githubusercontent.com/10185
 
 選択画面で切り替えたい（新規作成したい）ブランチを選択することでブランチの切り替えを行うことができる
 
-![image](https://user-images.githubusercontent.com/101854188/179949501-8f5f5fa8-04ef-4976-8fe6-01183f92ffeb.png)
+![branch](https://user-images.githubusercontent.com/101854188/179949501-8f5f5fa8-04ef-4976-8fe6-01183f92ffeb.png)
 
