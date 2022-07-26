@@ -7,7 +7,6 @@
 # 応用編
 * [[VSCode連携]]
 * [[Issues]]
-* [[Pull Requests]]
 * [[branch別に開発を行う]]
 
 # 管理者編
