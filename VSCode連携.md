@@ -1,7 +1,10 @@
 # 目次
 * [[Gitとの連携方法|VSCode連携#Gitとの連携方法]]
 * [[Commit, Push, Pullのやり方|VSCode連携#Commit-Push-Pullのやり方]]
-* [[その他の便利機能|VSCode連携#その他の便利機能]]
+* その他の便利機能
+    * [[ファイルの変更をすべて元に戻す|VSCode連携#ファイルの変更をすべて元に戻す]]
+    * [[直前のコミットを元に戻す|VSCode連携#直前のコミットを元に戻す]]
+    * [[branchの切り替え|VSCode連携#branchの切り替え]]
 <br/>
 
 # Gitとの連携方法
