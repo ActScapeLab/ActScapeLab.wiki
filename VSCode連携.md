@@ -57,11 +57,13 @@
 
 これを押すことで変更がPushされ、GitHubから変更済みの最新データを閲覧することができる
 
+また，このボタンは共同編集者がいた場合，その変更内容をローカルに取り込むPullも同時に行っている
+
 <img src=https://user-images.githubusercontent.com/101854188/179943899-4e7a3908-c87c-4e61-ac83-4cb91d8809aa.png width=40%/>
 
 
 ## Pull
-Commitボタンの左側にあるメニューボタンを押すと、Pushという項目があるため、これを選択することでリモートリポジトリからデータをロードすることができる
+Commitボタンの左側にあるメニューボタンを押すと、Pullという項目があるため、これを選択することでリモートリポジトリからデータをロードすることができる
 
 <img src=https://user-images.githubusercontent.com/101854188/179945100-eceed8ff-3c40-4bce-89d4-e700bc937a69.png width=40%/>
 
